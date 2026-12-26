@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="light">
+
+<!-- Mirrored from https://sprintora-html.vercel.app/auth-lock-screen.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 08:33:04 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lock Screen | Sprintora – Project Management Dashboard</title>
+  <meta name="description" content="Lock screen that asks the analyst for their password after inactivity.">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <!-- Open Graph (update the URLs when you publish) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sprintora">
+  <meta property="og:title" content="Lock Screen | Sprintora">
+  <meta property="og:description" content="Lock screen that asks the analyst for their password after inactivity.">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <!-- Fonts are bundled locally inside style.css (assets/fonts). No Google requests. -->
+  <link id="sp-style" rel="stylesheet" href="assets/css/style.rtl.css" data-ltr="assets/css/style.css" data-rtl="assets/css/style.rtl.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body class="sp-bare">
+  <a class="sp-skip" href="#main">Skip to content</a>
+  <main id="main" tabindex="-1">
+    <div class="sp-center"><div class="sp-center__box" style="max-width: 380px">
+      <div class="mb-4"><a href="index.html" class="sp-logo"><img src="assets/images/logo-mark.svg" alt="" width="32" height="32"><span>Sprintora</span></a></div>
+      <span class="sp-avatar mx-auto" style="width: 72px; height: 72px; font-size: 1.4rem; border-radius: 18px;">RV</span>
+      <h1 class="h4 mt-3 mb-1">Ria Verma</h1>
+      <p class="mb-4">Locked after 15 minutes of inactivity.</p>
+      <form class="text-start" data-validate data-redirect="index.html" novalidate>
+        <label class="form-label" for="lockPass">Password</label>
+        <div class="sp-pass mb-3"><input type="password" class="form-control" id="lockPass" required minlength="8" autocomplete="current-password"><button class="btn btn-ghost btn-icon btn-sm" type="button" data-pass-toggle aria-label="Show password"><i data-feather="eye"></i></button></div>
+        <div class="invalid-feedback mb-2">Enter your password.</div>
+        <button class="btn btn-primary w-100" type="submit"><i data-feather="unlock"></i> Unlock</button>
+      </form>
+      <p class="mt-4 fs-sm">Not you? <a href="auth-login.html" class="fw-semibold">Sign in as someone else</a></p>
+      <p class="form-text text-center mt-3 mb-0">Demo form: nothing is sent. Connect it to your own backend.</p>
+    </div></div>
+
+  </main>
+  <button class="btn btn-light btn-icon sp-bare__theme" type="button" data-sp-toggle="theme" aria-label="Toggle dark mode"><i data-feather="moon"></i></button>
+
+  <!-- Core scripts -->
+  <script src="assets/libs/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/libs/feather/feather.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pages/common.js"></script>
+</body>
+
+<!-- Mirrored from https://sprintora-html.vercel.app/auth-lock-screen.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 08:33:04 GMT -->
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="light">
+
+<!-- Mirrored from https://sprintora-html.vercel.app/reports.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 08:33:03 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports | Sprintora – Project Management Dashboard</title>
+  <meta name="description" content="Delivery reports: tasks completed, cycle time, on-time rate, created vs completed trend, status mix and project health.">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <!-- Open Graph (update the URLs when you publish) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sprintora">
+  <meta property="og:title" content="Reports | Sprintora">
+  <meta property="og:description" content="Delivery reports: tasks completed, cycle time, on-time rate, created vs completed trend, status mix and project health.">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <!-- Fonts are bundled locally inside style.css (assets/fonts). No Google requests. -->
+  <link id="sp-style" rel="stylesheet" href="assets/css/style.rtl.css" data-ltr="assets/css/style.css" data-rtl="assets/css/style.rtl.css">
+  <script src="assets/js/theme-init.js"></script>
+</head>
+<body>
+  <a class="sp-skip" href="#main">Skip to content</a>
+
+  <!-- ======================= SIDEBAR (vertical layout) ======================= -->
+  <aside class="sp-side" aria-label="Main navigation (vertical)">
+    <div class="sp-side__brand"><a href="index.html" class="sp-logo"><img src="assets/images/logo-mark.svg" alt="" width="30" height="30"><span>Sprintora</span></a></div>
+    <nav class="sp-side__body">
+      <div class="sp-side__group"><div class="sp-side__title">Workspace</div><ul><li><a href="index.html" data-bs-placement="right" title="Home"><i data-feather="home"></i><span>Home</span></a></li><li><a href="my-tasks.html" data-bs-placement="right" title="My Tasks"><i data-feather="check-circle"></i><span>My Tasks</span><span class="badge bg-primary ms-auto">12</span></a></li><li><a href="inbox.html" data-bs-placement="right" title="Inbox"><i data-feather="inbox"></i><span>Inbox</span></a></li><li><a href="calendar.html" data-bs-placement="right" title="Calendar"><i data-feather="calendar"></i><span>Calendar</span></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title d-flex justify-content-between align-items-center">Favorites<a href="projects.html" class="sp-side__add" aria-label="All projects"><i data-feather="plus"></i></a></div><ul><li><a href="board.html" title="Checkout redesign" data-noactive><i class="sp-pdot" style="background: var(--sp-m1)"></i><span>Checkout redesign</span><small class="ms-auto">CHK</small></a></li><li><a href="board.html" title="Mobile app 3.0" data-noactive><i class="sp-pdot" style="background: var(--sp-m2)"></i><span>Mobile app 3.0</span><small class="ms-auto">MOB</small></a></li><li><a href="board.html" title="Brand refresh" data-noactive><i class="sp-pdot" style="background: var(--sp-m3)"></i><span>Brand refresh</span><small class="ms-auto">BRD</small></a></li><li><a href="board.html" title="Data platform" data-noactive><i class="sp-pdot" style="background: var(--sp-m4)"></i><span>Data platform</span><small class="ms-auto">DAT</small></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title">Projects</div><ul><li><a href="projects.html" data-bs-placement="right" title="All Projects"><i data-feather="folder"></i><span>All Projects</span></a></li><li><a href="board.html" data-bs-placement="right" title="Board"><i data-feather="trello"></i><span>Board</span></a></li><li><a href="list-view.html" data-bs-placement="right" title="List View"><i data-feather="list"></i><span>List View</span></a></li><li><a href="timeline.html" data-bs-placement="right" title="Timeline"><i data-feather="bar-chart"></i><span>Timeline</span></a></li><li><a href="sprints.html" data-bs-placement="right" title="Sprints"><i data-feather="zap"></i><span>Sprints</span></a></li><li><a href="roadmap.html" data-bs-placement="right" title="Roadmap"><i data-feather="map"></i><span>Roadmap</span></a></li><li><a href="backlog.html" data-bs-placement="right" title="Backlog"><i data-feather="layers"></i><span>Backlog</span></a></li><li><a href="task-detail.html" data-bs-placement="right" title="Task Detail"><i data-feather="file-text"></i><span>Task Detail</span></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title">Team</div><ul><li><a href="team.html" data-bs-placement="right" title="Team"><i data-feather="users"></i><span>Team</span></a></li><li><a href="workload.html" data-bs-placement="right" title="Workload"><i data-feather="sliders"></i><span>Workload</span></a></li><li><a href="timesheets.html" data-bs-placement="right" title="Timesheets"><i data-feather="clock"></i><span>Timesheets</span></a></li><li><a href="goals.html" data-bs-placement="right" title="Goals"><i data-feather="target"></i><span>Goals</span></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title">Insights</div><ul><li><a href="reports.html" data-bs-placement="right" title="Reports"><i data-feather="pie-chart"></i><span>Reports</span></a></li><li><a href="files.html" data-bs-placement="right" title="Files"><i data-feather="paperclip"></i><span>Files</span></a></li><li><a href="automations.html" data-bs-placement="right" title="Automations"><i data-feather="cpu"></i><span>Automations</span></a></li><li><a href="integrations.html" data-bs-placement="right" title="Integrations"><i data-feather="link-2"></i><span>Integrations</span></a></li><li><a href="settings.html" data-bs-placement="right" title="Settings"><i data-feather="settings"></i><span>Settings</span></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title">Pages</div><ul><li><a href="auth-login.html" data-bs-placement="right" title="Login"><i data-feather="lock"></i><span>Login</span></a></li><li><a href="auth-register.html" data-bs-placement="right" title="Register"><i data-feather="lock"></i><span>Register</span></a></li><li><a href="auth-forgot-password.html" data-bs-placement="right" title="Forgot Password"><i data-feather="lock"></i><span>Forgot Password</span></a></li><li><a href="auth-two-factor.html" data-bs-placement="right" title="Two-Factor"><i data-feather="lock"></i><span>Two-Factor</span></a></li><li><a href="auth-lock-screen.html" data-bs-placement="right" title="Lock Screen"><i data-feather="lock"></i><span>Lock Screen</span></a></li><li><a href="profile.html" data-bs-placement="right" title="Profile"><i data-feather="file"></i><span>Profile</span></a></li><li><a href="pricing.html" data-bs-placement="right" title="Pricing"><i data-feather="file"></i><span>Pricing</span></a></li><li><a href="error-404.html" data-bs-placement="right" title="404 Error"><i data-feather="file"></i><span>404 Error</span></a></li><li><a href="error-500.html" data-bs-placement="right" title="500 Error"><i data-feather="file"></i><span>500 Error</span></a></li><li><a href="maintenance.html" data-bs-placement="right" title="Maintenance"><i data-feather="file"></i><span>Maintenance</span></a></li><li><a href="coming-soon.html" data-bs-placement="right" title="Coming Soon"><i data-feather="file"></i><span>Coming Soon</span></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title">Components</div><ul><li><a href="ui-alerts.html" data-bs-placement="right" title="Alerts"><i data-feather="box"></i><span>Alerts</span></a></li><li><a href="ui-badges.html" data-bs-placement="right" title="Badges"><i data-feather="box"></i><span>Badges</span></a></li><li><a href="ui-buttons.html" data-bs-placement="right" title="Buttons"><i data-feather="box"></i><span>Buttons</span></a></li><li><a href="ui-cards.html" data-bs-placement="right" title="Cards"><i data-feather="box"></i><span>Cards</span></a></li><li><a href="ui-dropdowns.html" data-bs-placement="right" title="Dropdowns"><i data-feather="box"></i><span>Dropdowns</span></a></li><li><a href="ui-modals.html" data-bs-placement="right" title="Modals"><i data-feather="box"></i><span>Modals</span></a></li><li><a href="ui-tabs.html" data-bs-placement="right" title="Tabs"><i data-feather="box"></i><span>Tabs</span></a></li><li><a href="ui-typography.html" data-bs-placement="right" title="Typography"><i data-feather="box"></i><span>Typography</span></a></li><li><a href="project-ui.html" data-bs-placement="right" title="Project UI"><i data-feather="grid"></i><span>Project UI</span></a></li><li><a href="form-elements.html" data-bs-placement="right" title="Forms"><i data-feather="edit-3"></i><span>Forms</span></a></li><li><a href="tables.html" data-bs-placement="right" title="Tables"><i data-feather="table"></i><span>Tables</span></a></li><li><a href="charts.html" data-bs-placement="right" title="Charts"><i data-feather="bar-chart-2"></i><span>Charts</span></a></li><li><a href="icons.html" data-bs-placement="right" title="Icons"><i data-feather="feather"></i><span>Icons</span></a></li></ul></div>
+      <div class="sp-side__group"><div class="sp-side__title">Help</div><ul><li><a href="documentation.html" data-bs-placement="right" title="Documentation"><i data-feather="book-open"></i><span>Documentation</span></a></li></ul></div>
+    </nav>
+    <div class="sp-side__foot">
+      <div class="sp-side__sprint"><div class="d-flex justify-content-between"><b>Sprint 24</b><small>6 days left</small></div><div class="sp-bar"><span style="width: 58%"></span></div><small>34 of 58 points done</small></div>
+    </div>
+  </aside>
+
+  <div class="sp-app">
+  <!-- ======================= TOP BAR ======================= -->
+  <header class="sp-topbar">
+    <div class="sp-topbar__inner">
+      <button class="btn btn-ghost btn-icon sp-topbar__menu" type="button" data-bs-toggle="offcanvas" data-bs-target="#spMobileNav" aria-controls="spMobileNav" aria-label="Open menu"><i data-feather="menu"></i></button>
+      <button class="btn btn-ghost btn-icon sp-topbar__collapse" type="button" data-sp-toggle="sidebar" aria-label="Collapse sidebar"><i data-feather="sidebar"></i></button>
+      <span class="sp-topbar__logo"><a href="index.html" class="sp-logo"><img src="assets/images/logo-mark.svg" alt="" width="30" height="30"><span>Sprintora</span></a></span>
+      <div class="dropdown d-none d-md-block">
+        <button class="sp-tenant" type="button" data-bs-toggle="dropdown" aria-expanded="false"><span class="sp-tenant__dot"></span><span>Acme Studio</span><i data-feather="chevron-down"></i></button>
+        <ul class="dropdown-menu">
+          <li><h6 class="dropdown-header">Workspaces</h6></li>
+          <li><a class="dropdown-item active" href="#">Acme Studio <small class="ms-auto text-soft">24 members</small></a></li>
+          <li><a class="dropdown-item" href="#">Side Projects <small class="ms-auto text-soft">3 members</small></a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" href="settings.html"><i data-feather="plus"></i> New workspace</a></li>
+        </ul>
+      </div>
+
+      <div class="sp-search d-none d-lg-flex">
+        <i data-feather="search"></i>
+        <input type="search" class="form-control" placeholder="Search tasks, projects, people…" aria-label="Search">
+        <span class="sp-kbd">Ctrl K</span>
+      </div>
+
+      <div class="sp-topbar__actions">
+        <button class="btn btn-primary btn-sm d-none d-sm-inline-flex sp-newtask" type="button" data-bs-toggle="modal" data-bs-target="#spQuickTask"><i data-feather="plus"></i> New task</button>
+        <button class="btn btn-ghost btn-icon d-lg-none" type="button" aria-label="Search"><i data-feather="search"></i></button>
+        <button class="btn btn-ghost btn-icon" type="button" data-sp-toggle="theme" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Light / Dark" aria-label="Toggle dark mode"><i data-feather="moon"></i></button>
+        <div class="dropdown">
+          <button class="btn btn-ghost btn-icon position-relative" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifications"><i data-feather="bell"></i><span class="sp-dot-badge"></span></button>
+          <div class="dropdown-menu dropdown-menu-end p-0 sp-notify">
+            <div class="d-flex justify-content-between align-items-center px-3 py-2 border-bottom"><b class="fs-sm">Notifications</b><a href="inbox.html" class="fs-xs text-soft">See all</a></div>
+            <a class="dropdown-item align-items-start py-2 px-3" href="task-detail.html"><span class="sp-avatar sp-avatar--xs" style="background: var(--sp-m1)">DK</span><span class="fs-sm"><b>Daniel</b> mentioned you on <b>Checkout redesign</b></span></a>
+            <a class="dropdown-item align-items-start py-2 px-3" href="my-tasks.html"><span class="sp-avatar sp-avatar--xs" style="background: var(--sp-m3)">!</span><span class="fs-sm"><b>3 tasks</b> are due today</span></a>
+            <a class="dropdown-item align-items-start py-2 px-3" href="sprints.html"><span class="sp-avatar sp-avatar--xs" style="background: var(--sp-m2)">AS</span><span class="fs-sm"><b>Aisha</b> closed Sprint 23</span></a>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-icon" type="button" data-bs-toggle="offcanvas" data-bs-target="#spCustomizer" aria-controls="spCustomizer" aria-label="Theme settings"><i data-feather="settings"></i></button>
+        <div class="dropdown">
+          <button class="sp-me" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu"><span class="sp-avatar">RV</span><span class="d-none d-xxl-block text-start"><b>Ria Verma</b><small>Product Lead</small></span></button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><h6 class="dropdown-header">Ria Verma<br><span class="text-soft">ria@acme-studio.test</span></h6></li>
+            <li><a class="dropdown-item" href="profile.html"><i data-feather="user"></i> Profile</a></li>
+            <li><a class="dropdown-item" href="my-tasks.html"><i data-feather="check-circle"></i> My tasks</a></li>
+            <li><a class="dropdown-item" href="settings.html"><i data-feather="settings"></i> Settings</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="auth-lock-screen.html"><i data-feather="lock"></i> Lock screen</a></li>
+            <li><a class="dropdown-item" href="auth-login.html"><i data-feather="log-out"></i> Log out</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================= MENU BAR ======================= -->
+  <nav class="sp-menubar" aria-label="Main navigation">
+    <div class="sp-menubar__inner">
+      <ul class="sp-menu">
+        <li class="sp-menu__item dropdown"><button class="sp-menu__link" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i data-feather="home"></i><span>Workspace</span><i data-feather="chevron-down" class="sp-menu__caret"></i></button><ul class="dropdown-menu sp-menu__drop"><li><a class="dropdown-item" href="index.html"><i data-feather="home"></i><span>Home</span></a></li><li><a class="dropdown-item" href="my-tasks.html"><i data-feather="check-circle"></i><span>My Tasks</span><span class="badge bg-primary ms-auto">12</span></a></li><li><a class="dropdown-item" href="inbox.html"><i data-feather="inbox"></i><span>Inbox</span></a></li><li><a class="dropdown-item" href="calendar.html"><i data-feather="calendar"></i><span>Calendar</span></a></li></ul></li>
+        <li class="sp-menu__item dropdown"><button class="sp-menu__link" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i data-feather="folder"></i><span>Projects</span><i data-feather="chevron-down" class="sp-menu__caret"></i></button><ul class="dropdown-menu sp-menu__drop"><li><a class="dropdown-item" href="projects.html"><i data-feather="folder"></i><span>All Projects</span></a></li><li><a class="dropdown-item" href="board.html"><i data-feather="trello"></i><span>Board</span></a></li><li><a class="dropdown-item" href="list-view.html"><i data-feather="list"></i><span>List View</span></a></li><li><a class="dropdown-item" href="timeline.html"><i data-feather="bar-chart"></i><span>Timeline</span></a></li><li><a class="dropdown-item" href="sprints.html"><i data-feather="zap"></i><span>Sprints</span></a></li><li><a class="dropdown-item" href="roadmap.html"><i data-feather="map"></i><span>Roadmap</span></a></li><li><a class="dropdown-item" href="backlog.html"><i data-feather="layers"></i><span>Backlog</span></a></li><li><a class="dropdown-item" href="task-detail.html"><i data-feather="file-text"></i><span>Task Detail</span></a></li></ul></li>
+        <li class="sp-menu__item dropdown"><button class="sp-menu__link" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i data-feather="users"></i><span>Team</span><i data-feather="chevron-down" class="sp-menu__caret"></i></button><ul class="dropdown-menu sp-menu__drop"><li><a class="dropdown-item" href="team.html"><i data-feather="users"></i><span>Team</span></a></li><li><a class="dropdown-item" href="workload.html"><i data-feather="sliders"></i><span>Workload</span></a></li><li><a class="dropdown-item" href="timesheets.html"><i data-feather="clock"></i><span>Timesheets</span></a></li><li><a class="dropdown-item" href="goals.html"><i data-feather="target"></i><span>Goals</span></a></li></ul></li>
+        <li class="sp-menu__item dropdown"><button class="sp-menu__link" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i data-feather="pie-chart"></i><span>Insights</span><i data-feather="chevron-down" class="sp-menu__caret"></i></button><ul class="dropdown-menu sp-menu__drop"><li><a class="dropdown-item" href="reports.html"><i data-feather="pie-chart"></i><span>Reports</span></a></li><li><a class="dropdown-item" href="files.html"><i data-feather="paperclip"></i><span>Files</span></a></li><li><a class="dropdown-item" href="automations.html"><i data-feather="cpu"></i><span>Automations</span></a></li><li><a class="dropdown-item" href="integrations.html"><i data-feather="link-2"></i><span>Integrations</span></a></li><li><a class="dropdown-item" href="settings.html"><i data-feather="settings"></i><span>Settings</span></a></li></ul></li>
+        <li class="sp-menu__item dropdown"><button class="sp-menu__link" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i data-feather="file"></i><span>Pages</span><i data-feather="chevron-down" class="sp-menu__caret"></i></button><ul class="dropdown-menu sp-menu__drop sp-menu__drop--wide"><li><a class="dropdown-item" href="auth-login.html"><i data-feather="lock"></i><span>Login</span></a></li><li><a class="dropdown-item" href="auth-register.html"><i data-feather="lock"></i><span>Register</span></a></li><li><a class="dropdown-item" href="auth-forgot-password.html"><i data-feather="lock"></i><span>Forgot Password</span></a></li><li><a class="dropdown-item" href="auth-two-factor.html"><i data-feather="lock"></i><span>Two-Factor</span></a></li><li><a class="dropdown-item" href="auth-lock-screen.html"><i data-feather="lock"></i><span>Lock Screen</span></a></li><li><a class="dropdown-item" href="profile.html"><i data-feather="file"></i><span>Profile</span></a></li><li><a class="dropdown-item" href="pricing.html"><i data-feather="file"></i><span>Pricing</span></a></li><li><a class="dropdown-item" href="error-404.html"><i data-feather="file"></i><span>404 Error</span></a></li><li><a class="dropdown-item" href="error-500.html"><i data-feather="file"></i><span>500 Error</span></a></li><li><a class="dropdown-item" href="maintenance.html"><i data-feather="file"></i><span>Maintenance</span></a></li><li><a class="dropdown-item" href="coming-soon.html"><i data-feather="file"></i><span>Coming Soon</span></a></li></ul></li>
+        <li class="sp-menu__item dropdown"><button class="sp-menu__link" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i data-feather="box"></i><span>Components</span><i data-feather="chevron-down" class="sp-menu__caret"></i></button><ul class="dropdown-menu sp-menu__drop sp-menu__drop--wide"><li><a class="dropdown-item" href="ui-alerts.html"><i data-feather="box"></i><span>Alerts</span></a></li><li><a class="dropdown-item" href="ui-badges.html"><i data-feather="box"></i><span>Badges</span></a></li><li><a class="dropdown-item" href="ui-buttons.html"><i data-feather="box"></i><span>Buttons</span></a></li><li><a class="dropdown-item" href="ui-cards.html"><i data-feather="box"></i><span>Cards</span></a></li><li><a class="dropdown-item" href="ui-dropdowns.html"><i data-feather="box"></i><span>Dropdowns</span></a></li><li><a class="dropdown-item" href="ui-modals.html"><i data-feather="box"></i><span>Modals</span></a></li><li><a class="dropdown-item" href="ui-tabs.html"><i data-feather="box"></i><span>Tabs</span></a></li><li><a class="dropdown-item" href="ui-typography.html"><i data-feather="box"></i><span>Typography</span></a></li><li><a class="dropdown-item" href="project-ui.html"><i data-feather="grid"></i><span>Project UI</span></a></li><li><a class="dropdown-item" href="form-elements.html"><i data-feather="edit-3"></i><span>Forms</span></a></li><li><a class="dropdown-item" href="tables.html"><i data-feather="table"></i><span>Tables</span></a></li><li><a class="dropdown-item" href="charts.html"><i data-feather="bar-chart-2"></i><span>Charts</span></a></li><li><a class="dropdown-item" href="icons.html"><i data-feather="feather"></i><span>Icons</span></a></li></ul></li>
+        <li class="sp-menu__item"><a class="sp-menu__link" href="documentation.html"><i data-feather="book-open"></i><span>Documentation</span></a></li>
+      </ul>
+      <div class="sp-menubar__status d-none d-xxl-flex"><span class="sp-mono-sm text-soft">Sprint 24 · 6 days left</span></div>
+    </div>
+  </nav>
+
+  <!-- ======================= CONTENT ======================= -->
+  <main class="sp-content" id="main" tabindex="-1">
+    <div class="sp-container">
+
+      <div class="sp-head">
+        <div class="sp-head__main">
+          <span class="sp-head__eyebrow">Insights</span>
+          <h1>Reports</h1>
+          <p>Delivery across all projects in Acme Studio.</p>
+        </div>
+        <div class="sp-head__actions"><div class="sp-seg" role="group" aria-label="Range"><button type="button">30d</button><button type="button" class="active" aria-pressed="true">Quarter</button><button type="button">Year</button></div><button class="btn btn-light" type="button"><i data-feather="download"></i> Export</button></div>
+      </div>
+        <div class="row g-3 mb-4"><div class="col-6 col-xl-3"><div class="card h-100 sp-kpi2"><div class="card-body"><span class="sp-kpi2__label">Tasks completed</span><div class="sp-kpi2__val">559<small></small></div><div class="sp-kpi2__meta"><span class="sp-delta is-up">+14%</span>vs last quarter</div></div></div></div><div class="col-6 col-xl-3"><div class="card h-100 sp-kpi2"><div class="card-body"><span class="sp-kpi2__label">Avg cycle time</span><div class="sp-kpi2__val">6.5<small>d</small></div><div class="sp-kpi2__meta"><span class="sp-delta is-up">−0.8d</span>start to done</div></div></div></div><div class="col-6 col-xl-3"><div class="card h-100 sp-kpi2"><div class="card-body"><span class="sp-kpi2__label">On-time delivery</span><div class="sp-kpi2__val">87<small>%</small></div><div class="sp-kpi2__meta"><span class="sp-delta is-up">+5</span>due date met</div></div></div></div><div class="col-6 col-xl-3"><div class="card h-100 sp-kpi2"><div class="card-body"><span class="sp-kpi2__label">Bugs reopened</span><div class="sp-kpi2__val">4.1<small>%</small></div><div class="sp-kpi2__meta"><span class="sp-delta is-down">+0.6</span>of closed bugs</div></div></div></div></div>
+        <div class="row g-3 mb-4">
+          <div class="col-xl-8">
+            <div class="card h-100">
+              <div class="card-header"><h2 class="card-title"><i data-feather="trending-up"></i> Created vs completed</h2><div class="sp-legend"><span><i style="background: var(--sp-m1)"></i>Created</span><span><i style="background: var(--sp-primary)"></i>Completed</span></div></div>
+              <div class="card-body">
+                <div id="chart-throughput"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-4">
+            <div class="card h-100">
+              <div class="card-header"><h2 class="card-title"><i data-feather="pie-chart"></i> Tasks by status</h2></div>
+              <div class="card-body">
+                <div id="chart-status"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row g-3 ">
+          <div class="col-xl-6">
+            <div class="card h-100">
+              <div class="card-header"><h2 class="card-title"><i data-feather="clock"></i> Time in each stage</h2></div>
+              <div class="card-body">
+                <div id="chart-cycle"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="card h-100">
+              <div class="card-header"><h2 class="card-title"><i data-feather="activity"></i> Project health</h2></div>
+              <div class="">
+                <div class="table-responsive"><table class="table"><thead><tr><th>Project</th><th>Progress</th><th>Overdue</th><th>Health</th></tr></thead><tbody><tr><td><span class="sp-proj"><i class="sp-pdot" style="background: var(--sp-m1)"></i>Checkout redesign</span></td><td style="min-width: 140px"><div class="d-flex align-items-center gap-2"><div class="sp-bar sp-bar--project flex-grow-1" style="--pc: var(--sp-m1)"><span style="width: 72%"></span></div><span class="sp-mono-sm">72%</span></div></td><td class="sp-num">1</td><td><span class="sp-status sp-status--done"><i></i>On track</span></td></tr><tr><td><span class="sp-proj"><i class="sp-pdot" style="background: var(--sp-m2)"></i>Mobile app 3.0</span></td><td style="min-width: 140px"><div class="d-flex align-items-center gap-2"><div class="sp-bar sp-bar--project flex-grow-1" style="--pc: var(--sp-m2)"><span style="width: 46%"></span></div><span class="sp-mono-sm">46%</span></div></td><td class="sp-num">4</td><td><span class="sp-status sp-status--review"><i></i>At risk</span></td></tr><tr><td><span class="sp-proj"><i class="sp-pdot" style="background: var(--sp-m3)"></i>Brand refresh</span></td><td style="min-width: 140px"><div class="d-flex align-items-center gap-2"><div class="sp-bar sp-bar--project flex-grow-1" style="--pc: var(--sp-m3)"><span style="width: 88%"></span></div><span class="sp-mono-sm">88%</span></div></td><td class="sp-num">0</td><td><span class="sp-status sp-status--done"><i></i>On track</span></td></tr><tr><td><span class="sp-proj"><i class="sp-pdot" style="background: var(--sp-m4)"></i>Data platform</span></td><td style="min-width: 140px"><div class="d-flex align-items-center gap-2"><div class="sp-bar sp-bar--project flex-grow-1" style="--pc: var(--sp-m4)"><span style="width: 31%"></span></div><span class="sp-mono-sm">31%</span></div></td><td class="sp-num">6</td><td><span class="sp-status sp-status--blocked"><i></i>Off track</span></td></tr><tr><td><span class="sp-proj"><i class="sp-pdot" style="background: var(--sp-m5)"></i>Support ops</span></td><td style="min-width: 140px"><div class="d-flex align-items-center gap-2"><div class="sp-bar sp-bar--project flex-grow-1" style="--pc: var(--sp-m5)"><span style="width: 64%"></span></div><span class="sp-mono-sm">64%</span></div></td><td class="sp-num">0</td><td><span class="sp-status sp-status--done"><i></i>On track</span></td></tr></tbody></table></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+    </div>
+  </main>
+
+  <footer class="sp-footer">
+    <div class="sp-footer__inner">
+      <span>© <span data-year>2026</span> Sprintora. Demo data only. All people and companies are fictional.</span>
+      <span>Made by <a href="#">KPSTechZone07</a></span>
+    </div>
+  </footer>
+  </div>
+
+  <!-- ======================= MOBILE NAV ======================= -->
+  <div class="offcanvas offcanvas-start sp-mnav" tabindex="-1" id="spMobileNav" aria-labelledby="spMobileNavLabel">
+    <div class="offcanvas-header"><span id="spMobileNavLabel"><a href="index.html" class="sp-logo"><img src="assets/images/logo-mark.svg" alt="" width="30" height="30"><span>Sprintora</span></a></span><button type="button" class="btn btn-ghost btn-icon btn-sm" data-bs-dismiss="offcanvas" aria-label="Close menu"><i data-feather="x"></i></button></div>
+    <div class="offcanvas-body">
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Workspace</div><ul><li><a href="index.html"><i data-feather="home"></i><span>Home</span></a></li><li><a href="my-tasks.html"><i data-feather="check-circle"></i><span>My Tasks</span></a></li><li><a href="inbox.html"><i data-feather="inbox"></i><span>Inbox</span></a></li><li><a href="calendar.html"><i data-feather="calendar"></i><span>Calendar</span></a></li></ul></div>
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Projects</div><ul><li><a href="projects.html"><i data-feather="folder"></i><span>All Projects</span></a></li><li><a href="board.html"><i data-feather="trello"></i><span>Board</span></a></li><li><a href="list-view.html"><i data-feather="list"></i><span>List View</span></a></li><li><a href="timeline.html"><i data-feather="bar-chart"></i><span>Timeline</span></a></li><li><a href="sprints.html"><i data-feather="zap"></i><span>Sprints</span></a></li><li><a href="roadmap.html"><i data-feather="map"></i><span>Roadmap</span></a></li><li><a href="backlog.html"><i data-feather="layers"></i><span>Backlog</span></a></li><li><a href="task-detail.html"><i data-feather="file-text"></i><span>Task Detail</span></a></li></ul></div>
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Team</div><ul><li><a href="team.html"><i data-feather="users"></i><span>Team</span></a></li><li><a href="workload.html"><i data-feather="sliders"></i><span>Workload</span></a></li><li><a href="timesheets.html"><i data-feather="clock"></i><span>Timesheets</span></a></li><li><a href="goals.html"><i data-feather="target"></i><span>Goals</span></a></li></ul></div>
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Insights</div><ul><li><a href="reports.html"><i data-feather="pie-chart"></i><span>Reports</span></a></li><li><a href="files.html"><i data-feather="paperclip"></i><span>Files</span></a></li><li><a href="automations.html"><i data-feather="cpu"></i><span>Automations</span></a></li><li><a href="integrations.html"><i data-feather="link-2"></i><span>Integrations</span></a></li><li><a href="settings.html"><i data-feather="settings"></i><span>Settings</span></a></li></ul></div>
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Pages</div><ul><li><a href="auth-login.html"><i data-feather="lock"></i><span>Login</span></a></li><li><a href="auth-register.html"><i data-feather="lock"></i><span>Register</span></a></li><li><a href="auth-forgot-password.html"><i data-feather="lock"></i><span>Forgot Password</span></a></li><li><a href="auth-two-factor.html"><i data-feather="lock"></i><span>Two-Factor</span></a></li><li><a href="auth-lock-screen.html"><i data-feather="lock"></i><span>Lock Screen</span></a></li><li><a href="profile.html"><i data-feather="file"></i><span>Profile</span></a></li><li><a href="pricing.html"><i data-feather="file"></i><span>Pricing</span></a></li><li><a href="error-404.html"><i data-feather="file"></i><span>404 Error</span></a></li><li><a href="error-500.html"><i data-feather="file"></i><span>500 Error</span></a></li><li><a href="maintenance.html"><i data-feather="file"></i><span>Maintenance</span></a></li><li><a href="coming-soon.html"><i data-feather="file"></i><span>Coming Soon</span></a></li></ul></div>
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Components</div><ul><li><a href="ui-alerts.html"><i data-feather="box"></i><span>Alerts</span></a></li><li><a href="ui-badges.html"><i data-feather="box"></i><span>Badges</span></a></li><li><a href="ui-buttons.html"><i data-feather="box"></i><span>Buttons</span></a></li><li><a href="ui-cards.html"><i data-feather="box"></i><span>Cards</span></a></li><li><a href="ui-dropdowns.html"><i data-feather="box"></i><span>Dropdowns</span></a></li><li><a href="ui-modals.html"><i data-feather="box"></i><span>Modals</span></a></li><li><a href="ui-tabs.html"><i data-feather="box"></i><span>Tabs</span></a></li><li><a href="ui-typography.html"><i data-feather="box"></i><span>Typography</span></a></li><li><a href="project-ui.html"><i data-feather="grid"></i><span>Project UI</span></a></li><li><a href="form-elements.html"><i data-feather="edit-3"></i><span>Forms</span></a></li><li><a href="tables.html"><i data-feather="table"></i><span>Tables</span></a></li><li><a href="charts.html"><i data-feather="bar-chart-2"></i><span>Charts</span></a></li><li><a href="icons.html"><i data-feather="feather"></i><span>Icons</span></a></li></ul></div>
+      <div class="sp-mnav__group"><div class="sp-mnav__title">Help</div><ul><li><a href="documentation.html"><i data-feather="book-open"></i><span>Documentation</span></a></li></ul></div>
+    </div>
+  </div>
+
+  <!-- Quick add task (demo form, sends nothing) -->
+  <div class="modal fade" id="spQuickTask" tabindex="-1" aria-labelledby="spQuickTaskLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><form class="modal-content" data-validate novalidate>
+      <div class="modal-header"><h2 class="modal-title h5" id="spQuickTaskLabel">New task</h2><button type="button" class="btn btn-ghost btn-icon btn-sm" data-bs-dismiss="modal" aria-label="Close"><i data-feather="x"></i></button></div>
+      <div class="modal-body">
+        <div class="mb-3"><label class="form-label" for="qtTitle">Task name</label><input class="form-control" id="qtTitle" required placeholder="e.g. Write release notes"><div class="invalid-feedback">Please name the task.</div></div>
+        <div class="row g-3">
+          <div class="col-sm-6"><label class="form-label" for="qtProject">Project</label><select class="form-select" id="qtProject"><option>Checkout redesign</option><option>Mobile app 3.0</option><option>Brand refresh</option><option>Data platform</option></select></div>
+          <div class="col-sm-6"><label class="form-label" for="qtDue">Due date</label><input type="date" class="form-control" id="qtDue" value="2026-12-18"></div>
+          <div class="col-sm-6"><label class="form-label" for="qtWho">Assignee</label><select class="form-select" id="qtWho"><option>Ria Verma</option><option>Daniel Kim</option><option>Aisha Said</option><option>Leo Martin</option></select></div>
+          <div class="col-sm-6"><label class="form-label" for="qtPrio">Priority</label><select class="form-select" id="qtPrio"><option>Urgent</option><option selected>High</option><option>Medium</option><option>Low</option></select></div>
+        </div>
+      </div>
+      <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-primary">Create task</button></div>
+    </form></div>
+  </div>
+
+  <button class="btn btn-dark sp-cz-fab" type="button" data-bs-toggle="offcanvas" data-bs-target="#spCustomizer" aria-controls="spCustomizer" aria-label="Open Theme Customizer"><i data-feather="sliders"></i></button>
+  <!-- ======================= THEME CUSTOMIZER ======================= -->
+  <div class="offcanvas offcanvas-end sp-customizer" tabindex="-1" id="spCustomizer" aria-labelledby="spCustomizerLabel">
+    <div class="offcanvas-header">
+      <div><h2 class="h5" id="spCustomizerLabel">Theme Customizer</h2><p>Saved in this browser. Defaults live in theme-init.js.</p></div>
+      <button type="button" class="btn btn-ghost btn-icon btn-sm" data-bs-dismiss="offcanvas" aria-label="Close"><i data-feather="x"></i></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Color mode</div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-theme" data-setting="theme" value="light"><span><i data-feather="sun"></i>Light</span></label><label class="sp-cz-option"><input type="radio" name="cz-theme" data-setting="theme" value="dark"><span><i data-feather="moon"></i>Dark</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Font family</div><div class="sp-cz-options"><label class="sp-cz-option"><input type="radio" name="cz-font" data-setting="font" value="bricolage"><span><b class="sp-cz-font" style="font-family: 'Bricolage Grotesque'">Aa</b><span class="sp-cz-font-name">Bricolage</span></span></label><label class="sp-cz-option"><input type="radio" name="cz-font" data-setting="font" value="inter"><span><b class="sp-cz-font" style="font-family: 'Inter'">Aa</b><span class="sp-cz-font-name">Inter</span></span></label><label class="sp-cz-option"><input type="radio" name="cz-font" data-setting="font" value="grotesk"><span><b class="sp-cz-font" style="font-family: 'Space Grotesk'">Aa</b><span class="sp-cz-font-name">Grotesk</span></span></label><label class="sp-cz-option"><input type="radio" name="cz-font" data-setting="font" value="manrope"><span><b class="sp-cz-font" style="font-family: 'Manrope'">Aa</b><span class="sp-cz-font-name">Manrope</span></span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Font size</div><div class="sp-cz-options sp-cz-options--3"><label class="sp-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="13"><span>Small</span></label><label class="sp-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="14"><span>Default</span></label><label class="sp-cz-option"><input type="radio" name="cz-fs" data-setting="fontSize" value="15"><span>Large</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Primary color</div><div class="sp-cz-options sp-cz-options--colors"><label class="sp-cz-option sp-cz-swatch" title="Forest"><input type="radio" name="cz-primary" data-setting="primary" value="forest" aria-label="Forest"><span><i style="background: #2B7A5B"></i></span></label><label class="sp-cz-option sp-cz-swatch" title="Violet"><input type="radio" name="cz-primary" data-setting="primary" value="violet" aria-label="Violet"><span><i style="background: #7A5AF8"></i></span></label><label class="sp-cz-option sp-cz-swatch" title="Blue"><input type="radio" name="cz-primary" data-setting="primary" value="blue" aria-label="Blue"><span><i style="background: #3E7BFA"></i></span></label><label class="sp-cz-option sp-cz-swatch" title="Tangerine"><input type="radio" name="cz-primary" data-setting="primary" value="tangerine" aria-label="Tangerine"><span><i style="background: #F07A2B"></i></span></label><label class="sp-cz-option sp-cz-swatch" title="Berry"><input type="radio" name="cz-primary" data-setting="primary" value="berry" aria-label="Berry"><span><i style="background: #C2407A"></i></span></label><label class="sp-cz-option sp-cz-swatch" title="Ink"><input type="radio" name="cz-primary" data-setting="primary" value="ink" aria-label="Ink"><span><i style="background: #1C1B19"></i></span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Direction</div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-dir" data-setting="dir" value="ltr"><span><i data-feather="align-left"></i>LTR</span></label><label class="sp-cz-option"><input type="radio" name="cz-dir" data-setting="dir" value="rtl"><span><i data-feather="align-right"></i>RTL</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Corner radius</div><div class="sp-cz-options sp-cz-options--3"><label class="sp-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="sharp"><span>Sharp</span></label><label class="sp-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="soft"><span>Soft</span></label><label class="sp-cz-option"><input type="radio" name="cz-radius" data-setting="radius" value="round"><span>Round</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Density</div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-density" data-setting="density" value="comfortable"><span>Comfortable</span></label><label class="sp-cz-option"><input type="radio" name="cz-density" data-setting="density" value="compact"><span>Compact</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Navigation</div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-menu" data-setting="menu" value="vertical"><span><i data-feather="sidebar"></i>Vertical</span></label><label class="sp-cz-option"><input type="radio" name="cz-menu" data-setting="menu" value="horizontal"><span><i data-feather="columns" style="transform: rotate(90deg)"></i>Horizontal</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Sidebar size <small>(vertical)</small></div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-ss" data-setting="sidebarSize" value="full"><span>Full</span></label><label class="sp-cz-option"><input type="radio" name="cz-ss" data-setting="sidebarSize" value="compact"><span>Compact</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Menu color</div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-nav" data-setting="nav" value="light"><span>Light</span></label><label class="sp-cz-option"><input type="radio" name="cz-nav" data-setting="nav" value="dark"><span>Dark</span></label></div></div>
+      <div class="sp-cz-group"><div class="sp-cz-group__title">Layout width</div><div class="sp-cz-options "><label class="sp-cz-option"><input type="radio" name="cz-layout" data-setting="layout" value="fluid"><span>Fluid</span></label><label class="sp-cz-option"><input type="radio" name="cz-layout" data-setting="layout" value="boxed"><span>Boxed</span></label></div></div>
+    </div>
+    <div class="offcanvas-footer">
+      <button type="button" class="btn btn-light" data-sp-reset><i data-feather="rotate-ccw"></i> Reset</button>
+      <button type="button" class="btn btn-dark" data-bs-dismiss="offcanvas">Done</button>
+    </div>
+  </div>
+
+  <!-- Core scripts -->
+  <script src="assets/libs/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/libs/feather/feather.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/libs/apexcharts/apexcharts.min.js"></script>
+  <script src="assets/js/sp-charts.js"></script>
+  <script src="assets/js/pages/pm.js"></script>
+</body>
+
+<!-- Mirrored from https://sprintora-html.vercel.app/reports.html by HTTrack Website Copier/3.x [XR&CO], Thu, 24 Dec 2026 08:33:03 GMT -->
+</html>
